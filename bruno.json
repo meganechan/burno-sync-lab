@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "lab-git-sync",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
